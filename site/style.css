@@ -58,7 +58,6 @@ h1,h2,h3,p{margin:0}
 .about .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:24px 48px;align-items:start}
 .about .copy{display:flex;flex-direction:column;gap:18px}
 .about p{font-size:20px;max-width:52ch}
-.about .clients{font:14px var(--mono)}
 .about a{color:var(--bg)}
 
 .contact{padding-top:128px;padding-bottom:128px;display:flex;flex-direction:column;gap:28px}
