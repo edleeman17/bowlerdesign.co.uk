@@ -1,0 +1,70 @@
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:500 800;font-display:swap;src:url(fonts/BricolageGrotesque-500-800.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/IBMPlexMono-400.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/IBMPlexMono-500.woff2) format('woff2')}
+
+:root{
+  --bg:#121316; --panel:#1b1d22; --line:#2a2c33;
+  --text:#d9dbe0; --soft:#b9bcc5; --muted:#8b8f99; --white:#fff;
+  --lime:#d4f25a;
+  --sans:'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--lime)}
+a:hover{color:var(--white)}
+a:focus-visible{outline:2px solid var(--lime);outline-offset:3px;border-radius:4px}
+::selection{background:var(--lime);color:var(--bg)}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.mono{font-family:var(--mono)}
+
+.top{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:28px;padding-bottom:28px;font:14px var(--mono)}
+.top .brand{color:var(--white);text-decoration:none;font-weight:500}
+.top nav{display:flex;flex-wrap:wrap;gap:28px}
+.top nav a{text-decoration:none;color:var(--text)}
+.top nav a:hover{color:var(--lime)}
+
+.hero{padding-top:96px;padding-bottom:120px;display:flex;flex-direction:column;gap:40px}
+.hero h1{font-weight:800;font-size:clamp(48px,8vw,88px);line-height:.95;letter-spacing:-.03em;color:var(--white);max-width:12ch;text-wrap:balance}
+.hero h1 span{color:var(--lime)}
+.hero-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:32px;align-items:end}
+.hero-row p{font-size:21px;max-width:40ch;color:var(--soft)}
+.btn{display:inline-block;text-decoration:none;background:var(--lime);color:var(--bg);padding:16px 28px;border-radius:999px;font-weight:800}
+.btn:hover{background:var(--white);color:var(--bg)}
+.hero-row .actions{display:flex;justify-content:flex-end}
+
+.services{border-top:1px solid var(--line)}
+.service{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:8px 24px;padding:32px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.service .n{font:14px var(--mono);color:var(--muted)}
+.service h3{font-size:clamp(28px,3.5vw,36px);font-weight:800;color:var(--white);line-height:1.1}
+.service p{color:var(--soft);grid-column:span 2}
+@media (max-width:640px){.service p{grid-column:auto}}
+
+.care{padding-top:120px;padding-bottom:120px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:56px;align-items:center}
+.care h2,.about h2{font-size:clamp(40px,5vw,56px);line-height:1;font-weight:800}
+.care h2{color:var(--white)}
+.care .copy{display:flex;flex-direction:column;gap:18px}
+.care .copy p{color:var(--soft);max-width:44ch}
+.spec{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:32px;font:15px var(--mono);display:flex;flex-direction:column;gap:14px}
+.spec div{display:flex;justify-content:space-between;gap:16px}
+.spec dt{color:var(--muted)}
+.spec dd{margin:0;text-align:right}
+.spec .hl{color:var(--lime)}
+
+.about{background:var(--lime);color:var(--bg);padding:112px 0}
+.about .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:24px 48px;align-items:start}
+.about .copy{display:flex;flex-direction:column;gap:18px}
+.about p{font-size:20px;max-width:52ch}
+.about .clients{font:14px var(--mono)}
+.about a{color:var(--bg)}
+
+.contact{padding-top:128px;padding-bottom:128px;display:flex;flex-direction:column;gap:28px}
+.contact h2{font-size:clamp(56px,8vw,80px);line-height:.95;font-weight:800;color:var(--white);letter-spacing:-.02em}
+.contact p{color:var(--soft);font-size:21px}
+.contact .email{font-size:clamp(22px,4vw,32px);font-weight:800;word-break:break-word}
+
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding-top:28px;padding-bottom:28px;font:13px var(--mono);color:var(--muted)}
