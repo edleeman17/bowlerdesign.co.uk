@@ -22,7 +22,8 @@ h1,h2,h3,p{margin:0}
 .mono{font-family:var(--mono)}
 
 .top{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:28px;padding-bottom:28px;font:14px var(--mono)}
-.top .brand{color:var(--white);text-decoration:none;font-weight:500}
+.top .brand{color:var(--white);text-decoration:none;font-weight:500;display:inline-flex}
+.top .brand img{height:24px;width:auto;display:block}
 .top nav{display:flex;flex-wrap:wrap;gap:28px}
 .top nav a{text-decoration:none;color:var(--text)}
 .top nav a:hover{color:var(--lime)}
